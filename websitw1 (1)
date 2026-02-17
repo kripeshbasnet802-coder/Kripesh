@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stationery Shop Menu 🇳🇵</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            background-color: #4a90e2;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+        .section-title {
+            font-size: 24px;
+            margin-top: 30px;
+            border-bottom: 2px solid #4a90e2;
+            padding-bottom: 10px;
+            color: #4a90e2;
+        }
+        .items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .card {
+            background: white;
+            width: 210px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 10px;
+        }
+        .card img {
+            width: 180px;
+            height: 140px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        .price {
+            color: green;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+    </style>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</head>
+<body>
+
+<h1>📘 Stationery Menu - Reasonable Price</h1>
+
+<div class="container">
+
+    <div class="section-title">✏️ Writing Tools</div>
+    <div class="items">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588776814546-ec7e3b6f15e1" alt="Ball Pen">
+            <h3>Ball Pen</h3>
+            <p class="price">Rs. 50</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd" alt="Pencil">
+            <h3>Pencil</h3>
+            <p class="price">Rs. 15</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1593642634367-d91a135587b5" alt="Marker">
+            <h3>Marker</h3>
+            <p class="price">Rs. 100</p>
+        </div>
+    </div>
+
+    <div class="section-title">📒 Notebooks & Paper</div>
+    <div class="items">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1554774853-b0b8c8a65c85" alt="Notebook">
+            <h3>Notebook</h3>
+            <p class="price">R
+
